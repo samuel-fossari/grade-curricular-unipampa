@@ -9,7 +9,7 @@
   window.GRADE_CURSO_CONFIG = {
     sigla: 'es',
     title: 'Grade Curricular: Engenharia de Software',
-    subtitle: 'UNIPAMPA · Campus Alegrete · PPC 2020',
+    subtitle: 'UNIPAMPA · Campus Alegrete · PPC vigente',
     maxSemesters: 9,
     disciplines: [
       {

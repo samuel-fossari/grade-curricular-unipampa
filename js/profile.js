@@ -19,7 +19,7 @@
       name: 'Engenharia de Software',
       html: 'engenharia-software.html',
       icon: 'ti-code',
-      meta: '9 semestres · PPC 2020',
+      meta: '9 semestres · PPC vigente',
     },
     {
       sigla: 'cc',
