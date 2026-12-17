@@ -1,0 +1,5348 @@
+{
+  "fonte": {
+    "arquivo": "4284_Currículo Cursos - PPC todos.csv",
+    "recorte": "versao = CORRENTE",
+    "geradoEm": "2026-12-17",
+    "observacao": "Pré-requisitos e equivalências não entram: no CSV são atributos globais do código da disciplina, não da sua relação com o curso."
+  },
+  "cursos": {
+    "es": {
+      "codCurso": "ALES",
+      "curso": "CURSO DE ENGENHARIA DE SOFTWARE",
+      "semestres": 9,
+      "obrigatorias": [
+        {
+          "codigo": "AL0323",
+          "nome": "Algoritmos e Programação",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0324",
+          "nome": "Lógica Matemática",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0325",
+          "nome": "Matemática Discreta",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0326",
+          "nome": "Resolução de Problemas I",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0327",
+          "nome": "Banco de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0328",
+          "nome": "Computação e Sociedade",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0329",
+          "nome": "Interação Humano- Computador",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0330",
+          "nome": "Programação Orientada a Objetos",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0331",
+          "nome": "Resolução de Problemas II",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0332",
+          "nome": "Analise e Projeto de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0333",
+          "nome": "Arquitetura e Organização de Computadores",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0334",
+          "nome": "Estrutura de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0335",
+          "nome": "Inovação e Criatividade",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0336",
+          "nome": "Linguagens Formais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0337",
+          "nome": "Resolução de Problemas III",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0338",
+          "nome": "Analise e Projetos de Algoritmos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0340",
+          "nome": "Processo e Qualidade de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0341",
+          "nome": "Sistemas Operacionais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0342",
+          "nome": "Verificação e Validação",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0343",
+          "nome": "Resolução de Problemas IV",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0104",
+          "nome": "Administracao e Empreendedorismo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0344",
+          "nome": "Redes de Computadores",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0345",
+          "nome": "Mediçao e Análise",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0346",
+          "nome": "Resolução de Problemas V",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0339",
+          "nome": "Metodologia da Pesquisa Acadêmica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0347",
+          "nome": "Resolução de Problemas VI",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0125",
+          "nome": "Engenharia Economica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0348",
+          "nome": "Ética e Legislação em Computação",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0350",
+          "nome": "Trabalho de Conclusão de Curso I",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Trabalho de Conclusão de Curso",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0349",
+          "nome": "Teoria da Computação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0351",
+          "nome": "Trabalho de Conclusão de Curso II",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Trabalho de Conclusão de Curso",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0352",
+          "nome": "Estágio Obrigatório",
+          "ch": 240,
+          "creditos": 16,
+          "estrutura": "Estágio Obrigatório",
+          "periodo": 9
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL0001",
+          "nome": "Calculo I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0010",
+          "nome": "Calculo II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0069",
+          "nome": "Inteligencia Artificial",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0070",
+          "nome": "Projeto de Linguagens de Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0133",
+          "nome": "Sistemas de Informacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0160",
+          "nome": "Seguranca do Trabalho e Gestao Ambiental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0214",
+          "nome": "Programacão para Web",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0303",
+          "nome": "Laboratorio de Desenvolvimento de Jogos Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0507",
+          "nome": "Estrutura de Dados II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2013",
+          "nome": "Redacao Tecnica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2036",
+          "nome": "Acessibilidade e Inclusao Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2040",
+          "nome": "Aprendizado de Maquina",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2047",
+          "nome": "Introducao Ao Processamento de Imagens Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2048",
+          "nome": "Desafios de Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2051",
+          "nome": "Tecnologia em Contexto Social",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2054",
+          "nome": "Processamento de Linguagem Natural",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2058",
+          "nome": "Desenvolvimento de Software para Dispositivos Moveis",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2063",
+          "nome": "Introdução Ao Processamento Paralelo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2077",
+          "nome": "Práticas em Programação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2080",
+          "nome": "Produção de Textos Cientificos e Latex",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2081",
+          "nome": "Projeto de Sistemas Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2095",
+          "nome": "Acessibilidade Web",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2098",
+          "nome": "Computação e Cidadania",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2109",
+          "nome": "Modelo de Negócio na Área de Software",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2111",
+          "nome": "Tópicos de Redes de Computadores",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2119",
+          "nome": "Desenvolvimento  de Software para Web Semântica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2164",
+          "nome": "Automaçao de Teste de Sistema",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2168",
+          "nome": "Teste de Desempenho",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2174",
+          "nome": "Engenharia de Software Orientada a Agentes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2175",
+          "nome": "Engenharia Dirigida Por Modelos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2176",
+          "nome": "Introduçao a Analise de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2177",
+          "nome": "Topicos de Segurança de Sistemas e da Informaçao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2178",
+          "nome": "Topicos de Resoluçao de Problemas em Sistemas Unix/Linux I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2184",
+          "nome": "Topicos de Resoluçao de Problemas em Sistemas Unix/Linux II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2185",
+          "nome": "Topicos em Ataques e Defesa de Sistemas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2187",
+          "nome": "Desenvolvimento de Qualquer Coisa Como Um Serviço",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2188",
+          "nome": "Linguagens Especificas de Dominio",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2191",
+          "nome": "Topicos em Blockchain e Smart Contracts",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2204",
+          "nome": "Praticas de Interaçao Humano-Computador no Desenvolvimento de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2227",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2232",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2240",
+          "nome": "Libras I (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2244",
+          "nome": "Engenharia de Software Seguro",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2246",
+          "nome": "Topicos em Ataques e Defesa de Sistemas (EaD)",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2247",
+          "nome": "Introduçao Ao Processamento de Imagens Digitais (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2248",
+          "nome": "Engenharia de Software Seguro (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2254",
+          "nome": "Engenharia de Sistemas de Detecçao de Intrusoes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2257",
+          "nome": "Laboratorio de Avaliaçao de Desempenho",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2262",
+          "nome": "Laboratorio de Projetos de Engenharia de Software Inteligente (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2263",
+          "nome": "Acessibilidade e Inclusao Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2267",
+          "nome": "Gerenciamento de Recursos Computacionais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2268",
+          "nome": "Engenharia de Software Adversarial (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5006",
+          "nome": "Metodos de Otimizacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5086",
+          "nome": "Segurança de Sistemas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5087",
+          "nome": "Projeto e Desenvolvimento de Programas Paralelos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5088",
+          "nome": "Programabilidade de Infraestruturas de Rede",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5126",
+          "nome": "Topicos em Engenharia de Requisitos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5127",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5129",
+          "nome": "Computaçao em Nuvem",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5140",
+          "nome": "Segurança de Sistemas (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5149",
+          "nome": "Topicos Especiais em Analise de Imagens",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5151",
+          "nome": "Produçao de Textos Cientificos (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5162",
+          "nome": "Laboratorio de Inteligencia Artificial Aplicada",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5163",
+          "nome": "Laboratorio de Analise Critica, Escrita e Revisao de Artigos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5170",
+          "nome": "Introdução à Ciência de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5171",
+          "nome": "Laboratorio de Engenharia de Artefatos de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        }
+      ],
+      "optativas": []
+    },
+    "cc": {
+      "codCurso": "ALCC",
+      "curso": "CURSO DE CIÊNCIA DA COMPUTAÇÃO",
+      "semestres": 9,
+      "obrigatorias": [
+        {
+          "codigo": "AL0013",
+          "nome": "Circuitos Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0324",
+          "nome": "Lógica Matemática",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0493",
+          "nome": "Algoritmos e Programação para Computação",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0494",
+          "nome": "Introdução à Computação",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0495",
+          "nome": "Fundamentos de Matemática para Computação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0023",
+          "nome": "Arquitetura e Organizacao de Computadores I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0335",
+          "nome": "Inovação e Criatividade",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0348",
+          "nome": "Ética e Legislação em Computação",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0496",
+          "nome": "Cálculo para Computação I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0506",
+          "nome": "Estrutura de Dados I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0050",
+          "nome": "Programacao Orientada a Objetos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0497",
+          "nome": "Cálculo para Computação II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0507",
+          "nome": "Estrutura de Dados II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0508",
+          "nome": "Arquitetura e Organização de Computadores II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0498",
+          "nome": "Estruturas de Dados III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0499",
+          "nome": "Teoria dos Grafos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0509",
+          "nome": "Projeto e Análise de Algoritmos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0510",
+          "nome": "Sistemas Operacionais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0069",
+          "nome": "Inteligencia Artificial",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0336",
+          "nome": "Linguagens Formais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0500",
+          "nome": "Banco de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0511",
+          "nome": "Rede de Computadores",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0501",
+          "nome": "Teoria da Computação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0502",
+          "nome": "Interação Humano-Computador",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0503",
+          "nome": "Metodologia Cientifica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0504",
+          "nome": "Engenharia de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0512",
+          "nome": "Computação Gráfica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0350",
+          "nome": "Trabalho de Conclusão de Curso I",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Trabalho de Conclusão de Curso(TCC)",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0351",
+          "nome": "Trabalho de Conclusão de Curso II",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Trabalho de Conclusão de Curso(TCC)",
+          "periodo": 9
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL0003",
+          "nome": "Fisica I",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0006",
+          "nome": "Eletrotecnica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0011",
+          "nome": "Fisica II",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0019",
+          "nome": "Equacoes Diferenciais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0020",
+          "nome": "Calculo III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0030",
+          "nome": "Comunicação de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0032",
+          "nome": "Organizacao de Arquivos e Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0036",
+          "nome": "Equacoes Diferenciais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0070",
+          "nome": "Projeto de Linguagens de Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0094",
+          "nome": "Engenharia de Software II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0104",
+          "nome": "Administracao e Empreendedorismo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0113",
+          "nome": "Sistemas Distribuidos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0114",
+          "nome": "Compiladores",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0115",
+          "nome": "Banco de Dados II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0125",
+          "nome": "Engenharia Economica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0133",
+          "nome": "Sistemas de Informacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0160",
+          "nome": "Seguranca do Trabalho e Gestao Ambiental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0214",
+          "nome": "Programacão para Web",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0303",
+          "nome": "Laboratorio de Desenvolvimento de Jogos Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0325",
+          "nome": "Matemática Discreta",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0328",
+          "nome": "Computação e Sociedade",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0331",
+          "nome": "Resolução de Problemas II",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0332",
+          "nome": "Analise e Projeto de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0337",
+          "nome": "Resolução de Problemas III",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0340",
+          "nome": "Processo e Qualidade de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0342",
+          "nome": "Verificação e Validação",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0343",
+          "nome": "Resolução de Problemas IV",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0345",
+          "nome": "Mediçao e Análise",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0390",
+          "nome": "Fundamentos da Gestão Ambiental",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0420",
+          "nome": "Processamento Digital de Sinais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0425",
+          "nome": "Processamento Digital de Sinais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0432",
+          "nome": "Microcontroladores",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2036",
+          "nome": "Acessibilidade e Inclusao Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2040",
+          "nome": "Aprendizado de Maquina",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2047",
+          "nome": "Introducao Ao Processamento de Imagens Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2048",
+          "nome": "Desafios de Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2051",
+          "nome": "Tecnologia em Contexto Social",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2054",
+          "nome": "Processamento de Linguagem Natural",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2058",
+          "nome": "Desenvolvimento de Software para Dispositivos Moveis",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2063",
+          "nome": "Introdução Ao Processamento Paralelo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2077",
+          "nome": "Práticas em Programação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2080",
+          "nome": "Produção de Textos Cientificos e Latex",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2081",
+          "nome": "Projeto de Sistemas Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2095",
+          "nome": "Acessibilidade Web",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2109",
+          "nome": "Modelo de Negócio na Área de Software",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2111",
+          "nome": "Tópicos de Redes de Computadores",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2119",
+          "nome": "Desenvolvimento  de Software para Web Semântica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2124",
+          "nome": "Redes Neurais Artificiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2164",
+          "nome": "Automaçao de Teste de Sistema",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2168",
+          "nome": "Teste de Desempenho",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2174",
+          "nome": "Engenharia de Software Orientada a Agentes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2175",
+          "nome": "Engenharia Dirigida Por Modelos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2176",
+          "nome": "Introduçao a Analise de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2177",
+          "nome": "Topicos de Segurança de Sistemas e da Informaçao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2178",
+          "nome": "Topicos de Resoluçao de Problemas em Sistemas Unix/Linux I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2184",
+          "nome": "Topicos de Resoluçao de Problemas em Sistemas Unix/Linux II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2185",
+          "nome": "Topicos em Ataques e Defesa de Sistemas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2187",
+          "nome": "Desenvolvimento de Qualquer Coisa Como Um Serviço",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2188",
+          "nome": "Linguagens Especificas de Dominio",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2191",
+          "nome": "Topicos em Blockchain e Smart Contracts",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2204",
+          "nome": "Praticas de Interaçao Humano-Computador no Desenvolvimento de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2227",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2232",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2235",
+          "nome": "Sistemas Distribuídos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2236",
+          "nome": "Segurança da Informação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2240",
+          "nome": "Libras I (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2241",
+          "nome": "Libras II (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2242",
+          "nome": "Computação e Cidadania",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2246",
+          "nome": "Topicos em Ataques e Defesa de Sistemas (EaD)",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2247",
+          "nome": "Introduçao Ao Processamento de Imagens Digitais (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2248",
+          "nome": "Engenharia de Software Seguro (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2254",
+          "nome": "Engenharia de Sistemas de Detecçao de Intrusoes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2255",
+          "nome": "Extensao Universitaria em Computaçao",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2256",
+          "nome": "Resoluçao de Problemas da Comunidade com Devops",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2257",
+          "nome": "Laboratorio de Avaliaçao de Desempenho",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2258",
+          "nome": "Extensao Universitaria no Dominio Educacional",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        },
+        {
+          "codigo": "AL2259",
+          "nome": "Extensao Universitaria - Idea na Computaçao",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        },
+        {
+          "codigo": "AL2260",
+          "nome": "Extensao Universitaria - Divulgaçao Cientifica em Computaçao",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        },
+        {
+          "codigo": "AL2262",
+          "nome": "Laboratorio de Projetos de Engenharia de Software Inteligente (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2263",
+          "nome": "Acessibilidade e Inclusao Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2267",
+          "nome": "Gerenciamento de Recursos Computacionais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2268",
+          "nome": "Engenharia de Software Adversarial (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5006",
+          "nome": "Metodos de Otimizacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5086",
+          "nome": "Segurança de Sistemas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5087",
+          "nome": "Projeto e Desenvolvimento de Programas Paralelos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5088",
+          "nome": "Programabilidade de Infraestruturas de Rede",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5126",
+          "nome": "Topicos em Engenharia de Requisitos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5127",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5140",
+          "nome": "Segurança de Sistemas (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5149",
+          "nome": "Topicos Especiais em Analise de Imagens",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5151",
+          "nome": "Produçao de Textos Cientificos (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5162",
+          "nome": "Laboratorio de Inteligencia Artificial Aplicada",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5163",
+          "nome": "Laboratorio de Analise Critica, Escrita e Revisao de Artigos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5170",
+          "nome": "Introdução à Ciência de Dados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5171",
+          "nome": "Laboratorio de Engenharia de Artefatos de Software",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        }
+      ],
+      "optativas": [
+        {
+          "codigo": "AL2264",
+          "nome": "Extensão Universitária em Computação",
+          "ch": 120,
+          "creditos": 8,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        }
+      ]
+    },
+    "ec": {
+      "codCurso": "ALEC",
+      "curso": "CURSO DE ENGENHARIA CIVIL",
+      "semestres": null,
+      "obrigatorias": [
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0005",
+          "nome": "Algoritmos e Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0007",
+          "nome": "Desenho Tecnico",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0362",
+          "nome": "Introdução à Engenharia Civil",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0363",
+          "nome": "Calculo I",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0364",
+          "nome": "Geometria Descritiva",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0365",
+          "nome": "Práticas de Extensão em Engenharia Civil I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0003",
+          "nome": "Fisica I",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0010",
+          "nome": "Calculo II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0366",
+          "nome": "Quimica Geral e Experimental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0367",
+          "nome": "Desenho Técnico Civil e Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0368",
+          "nome": "Segurança e Saúde no Trabalho",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0369",
+          "nome": "Práticas de Extensão em Engenharia Civil II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0011",
+          "nome": "Fisica II",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0015",
+          "nome": "Mecanica Geral",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0019",
+          "nome": "Equacoes Diferenciais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0371",
+          "nome": "Ciência dos Materiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0372",
+          "nome": "Sistemas de Transportes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0374",
+          "nome": "Práticas de Extensão em Engenharia Civil III",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0038",
+          "nome": "Fenomenos de Transferencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0046",
+          "nome": "Topografia e Elementos de Geodesia",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0375",
+          "nome": "Resistência dos Materiais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0376",
+          "nome": "Materiais de Construção Civil I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0377",
+          "nome": "Estruturas Isostáticas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0378",
+          "nome": "Geologia de Engenharia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0379",
+          "nome": "Engenharia de Tráfego",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0380",
+          "nome": "Introdução à Engenharia Econômica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0006",
+          "nome": "Eletrotecnica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0037",
+          "nome": "Calculo Numerico",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0063",
+          "nome": "Projeto de Estruturas Viarias",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0170",
+          "nome": "Hidraulica Geral",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0171",
+          "nome": "Arquitetura",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0381",
+          "nome": "Resistência dos Materiais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0382",
+          "nome": "Materiais de Construção Civil II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0383",
+          "nome": "Mecânica dos Solos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0081",
+          "nome": "Instalacoes Eletricas Prediais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0086",
+          "nome": "Terraplanagem e Movimentacao de Terra",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0089",
+          "nome": "Construcao Civil I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0109",
+          "nome": "Hidrologia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0384",
+          "nome": "Estruturas Hiperestáticas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0385",
+          "nome": "Ações e Segurança das Estruturas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0386",
+          "nome": "Mecânica dos Solos II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0163",
+          "nome": "Instalacoes Hidraulicas Prediais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0388",
+          "nome": "Concreto Armado I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0389",
+          "nome": "Construção Civil II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0390",
+          "nome": "Fundamentos da Gestão Ambiental",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0391",
+          "nome": "Sistemas de Saneamento Básico I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0392",
+          "nome": "Obras de Terra",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0393",
+          "nome": "Materiais de Estruturas Viárias",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0394",
+          "nome": "Administração",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0395",
+          "nome": "Práticas de Extensão em Engenharia Civil VII",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0396",
+          "nome": "Concreto Armado II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0397",
+          "nome": "Orçamento e Programação de Obras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0398",
+          "nome": "Estruturas de Madeira",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0399",
+          "nome": "Sistemas de Saneamento Básico II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0400",
+          "nome": "Fundações",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0401",
+          "nome": "Estruturas Viárias e Mecânica dos Pavimentos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0402",
+          "nome": "Empreendedorismo",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0403",
+          "nome": "Práticas de Extensão em Engenharia Civil VIII",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0142",
+          "nome": "Legislacao, Etica e Exercicio Profissional de Engenharia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0148",
+          "nome": "Trabalho de Conclusao de Curso I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de conclusão de Curso",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0404",
+          "nome": "Concreto Armado III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0405",
+          "nome": "Gerenciamento de Obras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0406",
+          "nome": "Estruturas de Aço",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0407",
+          "nome": "Patologia das Construções",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0408",
+          "nome": "Projeto Integrado",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0409",
+          "nome": "Práticas de Extensão em Engenharia Civil IX",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0157",
+          "nome": "Trabalho de Conclusao de Curso II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de conclusão de Curso",
+          "periodo": 10
+        },
+        {
+          "codigo": "AL0410",
+          "nome": "Estágio Supervisionado",
+          "ch": 240,
+          "creditos": 16,
+          "estrutura": "Estágio Supervisionado",
+          "periodo": 10
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL0020",
+          "nome": "Calculo III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0021",
+          "nome": "Fisica III",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0036",
+          "nome": "Equacoes Diferenciais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0165",
+          "nome": "Alvenaria Estrutural",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0167",
+          "nome": "Industrializacao das Construcoes",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0173",
+          "nome": "Estruturas de Pontes",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0486",
+          "nome": "Metodologia Científica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2051",
+          "nome": "Tecnologia em Contexto Social",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2074",
+          "nome": "Materiais Poliméricos e Compósitos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2086",
+          "nome": "Mecânica das Rochas",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2126",
+          "nome": "Processo de Fabricação de Aços e Outros Metais",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2128",
+          "nome": "Gerenciamento e Tratamento de Residuos Solidos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2129",
+          "nome": "Madeiras e Seus Derivados",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2135",
+          "nome": "Plano de Prevençao e Proteçao Contra Incendio (Ppci)",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2146",
+          "nome": "Tratamento de Esgotos Domesticos",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2147",
+          "nome": "Gestao de Recursos Hidricos e Licenciamento Ambiental de Obras de Engenharia",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2155",
+          "nome": "Ferrovias",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2162",
+          "nome": "Geossintéticos e Aplicaçoes",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2167",
+          "nome": "Transporte Publico",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2169",
+          "nome": "ESTUDO DA AUTO CURA (self-healing) E DURABILIDADE DE CONCRETOS",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2182",
+          "nome": "Tecnologia das Argamassas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2196",
+          "nome": "Desempenho das Edificaçoes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2201",
+          "nome": "Estudos Basicos Hidrologicos para Projetos de Reservatorios",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2209",
+          "nome": "Acessibilidade em Edificacoes e no Ambiente Urbano",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2229",
+          "nome": "Práticas de Extensão em Engenharia Civil IV",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        },
+        {
+          "codigo": "AL2230",
+          "nome": "Práticas de Extensão em Engenharia Civil V",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        },
+        {
+          "codigo": "AL2231",
+          "nome": "Práticas de Extensão em Engenharia Civil VI",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Atividades Curriculares de Extensão Vinculadas (ACEVs)"
+        },
+        {
+          "codigo": "AL2243",
+          "nome": "Concreto Protendido",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2250",
+          "nome": "Tuneis",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2253",
+          "nome": "Mecanica das Rochas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5018",
+          "nome": "Fundamentos do Metodo de Elementos Finitos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5022",
+          "nome": "Metodologia do Trabalho Cientifico",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5024",
+          "nome": "Metodos Numericos em Engenharia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5025",
+          "nome": "Planejamento Experimental e Otimizacao de Processos",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5069",
+          "nome": "Tecnicas de Caracterizaçao dos Materiais I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5071",
+          "nome": "Ciencia dos Materiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5072",
+          "nome": "Fundamentos de Analise Experimental de Estruturas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5079",
+          "nome": "Materiais Compositos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5123",
+          "nome": "Materiais e Meio Ambiente",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5139",
+          "nome": "Introduçao a Mecanica do Continuo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5143",
+          "nome": "Análise Estrutural",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5144",
+          "nome": "Pavimentos e Meio Ambiente",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5145",
+          "nome": "Metodos Numericos para Simulaçao na Engenharia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        }
+      ],
+      "optativas": []
+    },
+    "ee": {
+      "codCurso": "ALEE",
+      "curso": "CURSO DE ENGENHARIA ELÉTRICA",
+      "semestres": 10,
+      "obrigatorias": [
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0003",
+          "nome": "Fisica I",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0005",
+          "nome": "Algoritmos e Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0363",
+          "nome": "Calculo I",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0428",
+          "nome": "Introdução à Engenharia Elétrica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0007",
+          "nome": "Desenho Tecnico",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0010",
+          "nome": "Calculo II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0011",
+          "nome": "Fisica II",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0013",
+          "nome": "Circuitos Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0366",
+          "nome": "Quimica Geral e Experimental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0412",
+          "nome": "Introdução a Circuitos e Medidas Elétricas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0019",
+          "nome": "Equacoes Diferenciais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0020",
+          "nome": "Calculo III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0021",
+          "nome": "Fisica III",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0023",
+          "nome": "Arquitetura e Organizacao de Computadores I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0413",
+          "nome": "Circuitos Elétricos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0036",
+          "nome": "Equacoes Diferenciais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0037",
+          "nome": "Calculo Numerico",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0038",
+          "nome": "Fenomenos de Transferencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0272",
+          "nome": "Sinais e Sistemas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0414",
+          "nome": "Circuitos Elétricos II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0415",
+          "nome": "Laboratório de Circuitos Elétricos I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0429",
+          "nome": "Eletromagnetismo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0041",
+          "nome": "Circuitos Magneticos e Transformadores",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0310",
+          "nome": "Sistemas de Comunicação I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0418",
+          "nome": "Laboratório de Circuitos Elétricos II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0419",
+          "nome": "Circuitos Eletrônicos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0430",
+          "nome": "Sistemas de Controle I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0431",
+          "nome": "Introdução a Sistemas Elétricos de Potência",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0432",
+          "nome": "Microcontroladores",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0058",
+          "nome": "Maquinas Eletricas I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0380",
+          "nome": "Introdução à Engenharia Econômica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0420",
+          "nome": "Processamento Digital de Sinais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0421",
+          "nome": "Circuitos Eletrônicos II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0433",
+          "nome": "Sistemas de Controle II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0434",
+          "nome": "Análise de Sistemas Elétricos de Potência",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0056",
+          "nome": "Sistemas Hidraulicos e Termicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0394",
+          "nome": "Administração",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0435",
+          "nome": "Distribuição de Energia Elétrica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0436",
+          "nome": "Máquinas Elétricas II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0437",
+          "nome": "Eletrônica Aplicada e Instrumentação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0438",
+          "nome": "Eletrônica de Potência",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0402",
+          "nome": "Empreendedorismo",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0439",
+          "nome": "Projeto Integrado I",
+          "ch": 150,
+          "creditos": 10,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0440",
+          "nome": "Trabalho de Conclusão de Curso I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de Conclusão de Curso I",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0441",
+          "nome": "Instalações Elétricas Prediais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0442",
+          "nome": "Automação de Processos Industriais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0142",
+          "nome": "Legislacao, Etica e Exercicio Profissional de Engenharia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0368",
+          "nome": "Segurança e Saúde no Trabalho",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0390",
+          "nome": "Fundamentos da Gestão Ambiental",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0443",
+          "nome": "Projeto Integrado II",
+          "ch": 150,
+          "creditos": 10,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0444",
+          "nome": "Trabalho de Conclusão de Curso II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Trabalho de Conclusão de Curso II",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0445",
+          "nome": "Planejamento, Operação e Controle de Sep",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0446",
+          "nome": "Instalações Elétricas Industriais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0447",
+          "nome": "Estágio Supervisionado em Eng Elétrica",
+          "ch": 240,
+          "creditos": 16,
+          "estrutura": "Estágio Supervisionado em Engenharia Elétrica",
+          "periodo": 10
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL0305",
+          "nome": "Controle Discreto",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0307",
+          "nome": "Ondas e Linhas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0315",
+          "nome": "Micro-Ondas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0316",
+          "nome": "Antenas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0320",
+          "nome": "Circuitos Ativos em Micro-Ondas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2032",
+          "nome": "Qualidade de Energia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2036",
+          "nome": "Acessibilidade e Inclusao Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2042",
+          "nome": "Concepcao de Circuitos Integrados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2051",
+          "nome": "Tecnologia em Contexto Social",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2124",
+          "nome": "Redes Neurais Artificiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2133",
+          "nome": "Projeto de Circuitos Integrados Analogicos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2211",
+          "nome": "Aterramento Eletrico",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2212",
+          "nome": "Circuitos Integrados de Radiofrequencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2213",
+          "nome": "Eficiencia Energetica da Avaliaçao Gerencial a Auditagem Energetica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2214",
+          "nome": "Eletronica de Potencia Aplicada a Sistemas Fotovoltaicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2215",
+          "nome": "Estabilidade de Sistemas Eletricos de Potencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2216",
+          "nome": "Fontes Renovaveis de Energia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2217",
+          "nome": "Modelagem e Controle de Conversores Estaticos de Potencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2218",
+          "nome": "Projeto de Conversores de Dados Integrados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2219",
+          "nome": "Projeto Mecanico de Linhas de Transmissão",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2220",
+          "nome": "Proteçao de Sistemas Eletricos de Potencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2221",
+          "nome": "Proteçao para Sistemas de Distribuiçao de Energia Eletrica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2223",
+          "nome": "Redes Eletricas Ativas de Distribuiçao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2224",
+          "nome": "Redes Eletricas Inteligentes",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2225",
+          "nome": "Sistemas de Modulação para Conversores Estaticos de Potencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2226",
+          "nome": "Subestaçoes de Energia Eletrica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2240",
+          "nome": "Libras I (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2241",
+          "nome": "Libras II (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5106",
+          "nome": "Microrredes de Energia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5112",
+          "nome": "Circuitos Integrados Analogicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        }
+      ],
+      "optativas": []
+    },
+    "em": {
+      "codCurso": "ALEM",
+      "curso": "CURSO DE ENGENHARIA MECÂNICA",
+      "semestres": 10,
+      "obrigatorias": [
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0003",
+          "nome": "Fisica I",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0005",
+          "nome": "Algoritmos e Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0007",
+          "nome": "Desenho Tecnico",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0363",
+          "nome": "Calculo I",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0366",
+          "nome": "Quimica Geral e Experimental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0465",
+          "nome": "Introduçao a Engenharia Mecanica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0006",
+          "nome": "Eletrotecnica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0010",
+          "nome": "Calculo II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0011",
+          "nome": "Fisica II",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0015",
+          "nome": "Mecanica Geral",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0033",
+          "nome": "Desenho Mecanico I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0175",
+          "nome": "Ciencia e Engenharia de Materiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0019",
+          "nome": "Equacoes Diferenciais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0020",
+          "nome": "Calculo III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0021",
+          "nome": "Fisica III",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0075",
+          "nome": "Termodinamica I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0192",
+          "nome": "Desenho Mecanico Computacional",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0375",
+          "nome": "Resistência dos Materiais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0474",
+          "nome": "Oficina de Práticas Mecânicas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0034",
+          "nome": "Metrologia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0037",
+          "nome": "Calculo Numerico",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0053",
+          "nome": "Maquinas Operatrizes",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0054",
+          "nome": "Lab.de Metalografia e Ensaio Mecanicos",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0078",
+          "nome": "Mecanica dos Fluidos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0381",
+          "nome": "Resistência dos Materiais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0466",
+          "nome": "Termodinâmica Aplicada",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0055",
+          "nome": "Dinamica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0074",
+          "nome": "Mecanismos",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0076",
+          "nome": "Usinagem",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0098",
+          "nome": "Transferencia de Calor e Massa",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0136",
+          "nome": "Maquinas de Fluido",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0176",
+          "nome": "Tratamentos Termicos e Superficiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0467",
+          "nome": "Mecânica da Fratura e Fadiga",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0096",
+          "nome": "Elementos de Maquinas I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0118",
+          "nome": "Conformacao Mecanica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0194",
+          "nome": "Vibracoes de Sistemas Mecanicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0196",
+          "nome": "Sistemas de Producao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0221",
+          "nome": "Topicos de Maquinas Eletricas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0380",
+          "nome": "Introdução à Engenharia Econômica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0471",
+          "nome": "Refrigeração e Ar Condicionado",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0099",
+          "nome": "Sistemas Hidraulicos e Pneumaticos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0117",
+          "nome": "Elementos de Maquinas II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0468",
+          "nome": "Manufatura Assistida Por Computador",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0469",
+          "nome": "Soldagem",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0470",
+          "nome": "Metodologia de Projeto de Produto",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0142",
+          "nome": "Legislacao, Etica e Exercicio Profissional de Engenharia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0215",
+          "nome": "Controle de Sistemas Mecanicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0394",
+          "nome": "Administração",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0472",
+          "nome": "Fundição",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0473",
+          "nome": "Projeto Integrado I",
+          "ch": 150,
+          "creditos": 10,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0116",
+          "nome": "Sistemas e Gestao de Qualidade",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0241",
+          "nome": "Trabalho de Conclusão de Curso I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de Conclusão de Curso",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0368",
+          "nome": "Segurança e Saúde no Trabalho",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0390",
+          "nome": "Fundamentos da Gestão Ambiental",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0475",
+          "nome": "Projeto Integrado II",
+          "ch": 150,
+          "creditos": 10,
+          "estrutura": "Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0159",
+          "nome": "Trabalho de Conclusao de Curso II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de Conclusão de Curso",
+          "periodo": 10
+        },
+        {
+          "codigo": "AL0242",
+          "nome": "Estágio Supervisionado",
+          "ch": 300,
+          "creditos": 20,
+          "estrutura": "Estágio Obrigatório",
+          "periodo": 10
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL0036",
+          "nome": "Equacoes Diferenciais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0056",
+          "nome": "Sistemas Hidraulicos e Termicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0119",
+          "nome": "Custos de Producao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL0486",
+          "nome": "Metodologia Científica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2043",
+          "nome": "Introducao a Robotica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2051",
+          "nome": "Tecnologia em Contexto Social",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2062",
+          "nome": "Introdução a Programação com Matlab",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2072",
+          "nome": "Análise Experimental de Tensões",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2073",
+          "nome": "Corrosão",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2074",
+          "nome": "Materiais Poliméricos e Compósitos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2090",
+          "nome": "Português Instrumental",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2115",
+          "nome": "Projeto de Sistemas de Controle",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2121",
+          "nome": "Introduçao à Dinamica Veicular",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2153",
+          "nome": "Ferros Fundidos e Ligas Leves",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2154",
+          "nome": "Tecnologia de Materiais Ceramicos e Revestimentos",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2190",
+          "nome": "Manutençao Mecanica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2227",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2232",
+          "nome": "Laboratorio de Engenharia de Software Aplicada em Negocios II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2240",
+          "nome": "Libras I (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2241",
+          "nome": "Libras II (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2245",
+          "nome": "Analise Numerica e Experimental em Conformaçao Mecanica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2249",
+          "nome": "Metalurgia e Fisica da Soldagem",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2265",
+          "nome": "Introduçao Ao Matlab",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL2266",
+          "nome": "Projeto de Sistemas de Controle",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5018",
+          "nome": "Fundamentos do Metodo de Elementos Finitos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5022",
+          "nome": "Metodologia do Trabalho Cientifico",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5025",
+          "nome": "Planejamento Experimental e Otimizacao de Processos",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5139",
+          "nome": "Introduçao a Mecanica do Continuo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5145",
+          "nome": "Metodos Numericos para Simulaçao na Engenharia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        },
+        {
+          "codigo": "AL5174",
+          "nome": "Metodologias Ativas de Aprendizagem Aplicadas em Tratamentos Termicos e Superficiais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação(CCCGs)"
+        }
+      ],
+      "optativas": []
+    },
+    "ea": {
+      "codCurso": "ALEA",
+      "curso": "CURSO DE ENGENHARIA AGRÍCOLA",
+      "semestres": 10,
+      "obrigatorias": [
+        {
+          "codigo": "AL0003",
+          "nome": "Fisica I",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0005",
+          "nome": "Algoritmos e Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0007",
+          "nome": "Desenho Tecnico",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0363",
+          "nome": "Calculo I",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0366",
+          "nome": "Quimica Geral e Experimental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0449",
+          "nome": "Introdução à Engenharia Agrícola",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0486",
+          "nome": "Metodologia Científica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0010",
+          "nome": "Calculo II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0011",
+          "nome": "Fisica II",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0015",
+          "nome": "Mecanica Geral",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0450",
+          "nome": "Princípios Básicos da Produção Vegetal",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0490",
+          "nome": "Desenho Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0006",
+          "nome": "Eletrotecnica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0038",
+          "nome": "Fenomenos de Transferencia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0377",
+          "nome": "Estruturas Isostáticas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0452",
+          "nome": "Fundamentos da Ciência do Solo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0482",
+          "nome": "Agroclimatologia",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0221",
+          "nome": "Topicos de Maquinas Eletricas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0232",
+          "nome": "Resistencia dos Materiais",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0296",
+          "nome": "Hidraulica Agricola",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0380",
+          "nome": "Introdução à Engenharia Econômica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0451",
+          "nome": "Materiais e Técnicas de Construção",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0454",
+          "nome": "Topografia",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0491",
+          "nome": "Geologia para Engenharia Agrícola",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0236",
+          "nome": "Estruturas de Aço e Madeira",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0370",
+          "nome": "Estruturas de Concreto",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0455",
+          "nome": "Elementos de Máquinas Agrícolas",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0456",
+          "nome": "Instrumentação e Automação Agrícola",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0457",
+          "nome": "Ajustamento de Observações Geodésicas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0488",
+          "nome": "Hidrologia Agrícola",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0492",
+          "nome": "Experimentação Agrícola",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0081",
+          "nome": "Instalacoes Eletricas Prediais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0253",
+          "nome": "Manejo e Conservação do Solo e da Água",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0394",
+          "nome": "Administração",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0458",
+          "nome": "Cartografia e Geoprocessamento",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0459",
+          "nome": "Cultivos e Agrícolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0460",
+          "nome": "Motores e Tratores Agrícolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0480",
+          "nome": "Mecânica dos Solos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0487",
+          "nome": "Relação Água-Solo-Planta",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0142",
+          "nome": "Legislacao, Etica e Exercicio Profissional de Engenharia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0255",
+          "nome": "Construções Rurais e Ambiência",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0461",
+          "nome": "Máquinas Agrícolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0462",
+          "nome": "Secagem e Aeração de Produtos Agrícolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0463",
+          "nome": "Geotecnologias Aplicadas a Pericias Agricolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0479",
+          "nome": "Irrigação e Drenagem",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0481",
+          "nome": "Projeto de Obras de Terra",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0256",
+          "nome": "Armazenamento e Beneficiamento de Produtos Agricolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0400",
+          "nome": "Fundações",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0402",
+          "nome": "Empreendedorismo",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0464",
+          "nome": "Irrigação Pressurizada",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0476",
+          "nome": "Mecanização Agrícola",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0477",
+          "nome": "Sensoriamento Remoto",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0484",
+          "nome": "Projeto Integrado I",
+          "ch": 150,
+          "creditos": 10,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0283",
+          "nome": "Trabalho de Conclusão de Curso I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de Conclusão de Curso",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0368",
+          "nome": "Segurança e Saúde no Trabalho",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0390",
+          "nome": "Fundamentos da Gestão Ambiental",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0453",
+          "nome": "Extensão Rural",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0478",
+          "nome": "Projeto de Unidades Armazenadoras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0483",
+          "nome": "Agricultura de Precisão",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0485",
+          "nome": "Projeto Integrado II",
+          "ch": 150,
+          "creditos": 10,
+          "estrutura": "Demais Componentes Curriculares Obrigatórios",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0284",
+          "nome": "Trabalho de Conclusão de Curso II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Trabalho de Conclusão de Curso",
+          "periodo": 10
+        },
+        {
+          "codigo": "AL0489",
+          "nome": "Estágio Obrigatório",
+          "ch": 210,
+          "creditos": 14,
+          "estrutura": "Estágio Curricular Obrigatório",
+          "periodo": 10
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2123",
+          "nome": "Projetos de Barragens de Pequeno Porte",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2132",
+          "nome": "Reuso da Agua",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2205",
+          "nome": "Fertilidade do Solo",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2233",
+          "nome": "Práticas em Cultivos Agrícolas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2234",
+          "nome": "Máquinas Auxiliares na Agricultura",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2237",
+          "nome": "Projeto e Construção de Estrada de Terra",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2238",
+          "nome": "Classificação de Grãos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2240",
+          "nome": "Libras I (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2241",
+          "nome": "Libras II (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "IT7665",
+          "nome": "Obras de Terra",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        }
+      ],
+      "optativas": []
+    },
+    "et": {
+      "codCurso": "ALET",
+      "curso": "CURSO DE ENGENHARIA DE TELECOMUNICAÇÕES",
+      "semestres": 10,
+      "obrigatorias": [
+        {
+          "codigo": "AL0002",
+          "nome": "Geometria Analitica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0003",
+          "nome": "Fisica I",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0004",
+          "nome": "Introducao a Ciencia e Tecnologia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0005",
+          "nome": "Algoritmos e Programacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0363",
+          "nome": "Calculo I",
+          "ch": 90,
+          "creditos": 6,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0368",
+          "nome": "Segurança e Saúde no Trabalho",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0411",
+          "nome": "Extensão I",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 1
+        },
+        {
+          "codigo": "AL0009",
+          "nome": "Algebra Linear",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0010",
+          "nome": "Calculo II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0011",
+          "nome": "Fisica II",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0013",
+          "nome": "Circuitos Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0022",
+          "nome": "Probabilidade e Estatistica",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0366",
+          "nome": "Quimica Geral e Experimental",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0412",
+          "nome": "Introdução a Circuitos e Medidas Elétricas",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 2
+        },
+        {
+          "codigo": "AL0019",
+          "nome": "Equacoes Diferenciais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0020",
+          "nome": "Calculo III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0021",
+          "nome": "Fisica III",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0023",
+          "nome": "Arquitetura e Organizacao de Computadores I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0367",
+          "nome": "Desenho Técnico Civil e Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0390",
+          "nome": "Fundamentos da Gestão Ambiental",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0413",
+          "nome": "Circuitos Elétricos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 3
+        },
+        {
+          "codigo": "AL0036",
+          "nome": "Equacoes Diferenciais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0037",
+          "nome": "Calculo Numerico",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0270",
+          "nome": "Eletromagnetismo Aplicado",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0271",
+          "nome": "Física Aplicada",
+          "ch": 75,
+          "creditos": 5,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0272",
+          "nome": "Sinais e Sistemas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0414",
+          "nome": "Circuitos Elétricos II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0415",
+          "nome": "Laboratório de Circuitos Elétricos I",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 4
+        },
+        {
+          "codigo": "AL0307",
+          "nome": "Ondas e Linhas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0308",
+          "nome": "Processos Estocasticos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0310",
+          "nome": "Sistemas de Comunicação I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0341",
+          "nome": "Sistemas Operacionais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0418",
+          "nome": "Laboratório de Circuitos Elétricos II",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0419",
+          "nome": "Circuitos Eletrônicos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL2165",
+          "nome": "Dispositivos Fotonicos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 5
+        },
+        {
+          "codigo": "AL0081",
+          "nome": "Instalacoes Eletricas Prediais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0309",
+          "nome": "Redes de Comunicação",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0313",
+          "nome": "Sistemas de Comunicaçao II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0315",
+          "nome": "Micro-Ondas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0322",
+          "nome": "Comunicacoes Opticas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0420",
+          "nome": "Processamento Digital de Sinais I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0421",
+          "nome": "Circuitos Eletrônicos II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0422",
+          "nome": "Extensão II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 6
+        },
+        {
+          "codigo": "AL0059",
+          "nome": "Eletronica Aplicada e Instrumentacao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0316",
+          "nome": "Antenas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0318",
+          "nome": "Sistemas de Comunicaçao III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0380",
+          "nome": "Introdução à Engenharia Econômica",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0423",
+          "nome": "Fundamentos de Sistemas Distribuídos",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0424",
+          "nome": "Circuitos Eletrônicos III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0425",
+          "nome": "Processamento Digital de Sinais II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0426",
+          "nome": "Extensão III",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 7
+        },
+        {
+          "codigo": "AL0105",
+          "nome": "Microcontroladores",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0144",
+          "nome": "Projeto de Pesquisa e Desenvolvimento",
+          "ch": 45,
+          "creditos": 3,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0317",
+          "nome": "Propagaçao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0320",
+          "nome": "Circuitos Ativos em Micro-Ondas",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0387",
+          "nome": "Comunicações Móveis",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0394",
+          "nome": "Administração",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0427",
+          "nome": "Projeto de Receptores e Transmissores de Rf",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 8
+        },
+        {
+          "codigo": "AL0142",
+          "nome": "Legislacao, Etica e Exercicio Profissional de Engenharia",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0155",
+          "nome": "Trabalho de Conclusao de Curso",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Trabalho de Conclusão de Curso (TCC)",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0402",
+          "nome": "Empreendedorismo",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Obrigatórios de Graduação",
+          "periodo": 9
+        },
+        {
+          "codigo": "AL0448",
+          "nome": "Estágio Supervisionado para a Engenharia de Telecomunicações",
+          "ch": 165,
+          "creditos": 11,
+          "estrutura": "Estágio Obrigatório",
+          "periodo": 10
+        }
+      ],
+      "complementares": [
+        {
+          "codigo": "AL0430",
+          "nome": "Sistemas de Controle I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2062",
+          "nome": "Introdução a Programação com Matlab",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2113",
+          "nome": "Libras",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2133",
+          "nome": "Projeto de Circuitos Integrados Analogicos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2139",
+          "nome": "Tv Digital",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2140",
+          "nome": "Processamento  Adaptativo de Sinais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2144",
+          "nome": "Relacoes Etnico-Raciais",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2148",
+          "nome": "Libras II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2149",
+          "nome": "Prototipaçao de Sistemas Digitais",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2150",
+          "nome": "Tecnicas de Diversidade em Sistemas de Comunicaçao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2183",
+          "nome": "Infraestrutura e Projeto de Redes de Comunicaçao",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2202",
+          "nome": "Projeto de Conversores de Dados Integrados",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2210",
+          "nome": "Sistemas Mimo e Comunicaçao Multiusuario",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2240",
+          "nome": "Libras I (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL2241",
+          "nome": "Libras II (EaD)",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5113",
+          "nome": "Circuitos Cmos Vlsi",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5117",
+          "nome": "Eletromagnetismo Avançado",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5118",
+          "nome": "Conversores Analogico-Digitais e Digital-Analogicos em Cmos",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5149",
+          "nome": "Topicos Especiais em Analise de Imagens",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5159",
+          "nome": "Projeto de Sistema Vlsi",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5160",
+          "nome": "Circuitos Integrados Analogicos I",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        },
+        {
+          "codigo": "AL5161",
+          "nome": "Circuitos Integrados Analogicos II",
+          "ch": 60,
+          "creditos": 4,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        }
+      ],
+      "optativas": [
+        {
+          "codigo": "AL2001",
+          "nome": "Matematica Basica",
+          "ch": 30,
+          "creditos": 2,
+          "estrutura": "Componentes Curriculares Complementares de Graduação"
+        }
+      ]
+    }
+  }
+}

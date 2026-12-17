@@ -863,7 +863,7 @@
       sem: 8,
       cat: 'et_sinais',
       prereqs: ["sist_com2"],
-      codigo: 'AL0321',
+      codigo: 'AL0387',
       ch: '30h',
       ch_teo: 30,
       ch_prat: 0,
