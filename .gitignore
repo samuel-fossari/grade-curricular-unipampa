@@ -3,3 +3,12 @@
 .env.*.local
 node_modules/
 js/auth/supabase-config.js
+
+# Dados pessoais de discentes (LGPD): nunca versionar nem publicar.
+# Os relatorios de historico escolar do GURI trazem nome, matricula, notas e
+# situacao de evasao identificados. O repositorio e publico.
+*.csv
+!scripts/*.csv
+historicos/
+**/Historico*Escolar*
+**/1742_*
