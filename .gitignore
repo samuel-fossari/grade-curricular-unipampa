@@ -4,6 +4,10 @@
 node_modules/
 js/auth/supabase-config.js
 
+# Documento de continuidade: detalha os pareceres da banca e caminhos locais.
+# Fica fora do repositorio publico; e material de trabalho, nao do produto.
+PLANO-CORRECOES.md
+
 # Dados pessoais de discentes (LGPD): nunca versionar nem publicar.
 # Os relatorios de historico escolar do GURI trazem nome, matricula, notas e
 # situacao de evasao identificados. O repositorio e publico.
