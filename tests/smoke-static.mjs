@@ -40,7 +40,7 @@ describe('smoke estático: arquivos e SW', () => {
     const htmlFiles = [];
     function walk(dir) {
       for (const name of fs.readdirSync(dir)) {
-        if (name === 'node_modules' || name.startsWith('.')) continue;
+        if (name === 'node_modules' || name === '_local' || name.startsWith('.')) continue;
         const p = path.join(dir, name);
         if (fs.statSync(p).isDirectory()) walk(p);
         else if (name.endsWith('.html')) htmlFiles.push(p);
