@@ -1,8 +1,12 @@
 # Plano do TCC 1
 
+> **Documento histórico, de antes da defesa de 02/12/2026.** Registra como a
+> monografia foi planejada e escrita. O plano em vigor, de correção pós-banca, é
+> o `_local/PLANO-CORRECOES.md`.
+
 O anteprojeto e o TCC são documentos diferentes. O anteprojeto apresenta a proposta. O TCC é a monografia desta fase. O prazo dito pelo orientador é segunda-feira, 23 de novembro de 2026, com no máximo 20 páginas antes da bibliografia. A escrita começa pelo conteúdo. O limite de páginas só vira corte se, no fim, o texto passar disso.
 
-O molde está em `/home/sam/Documentos/UNIPAMPA/2026.1/TCC/tcc1-overleaf/`, extraído do zip `TCC_I___Samuel_Anthonny_Fossari_Monteiro.zip`. É o template de artigo do SISBI, com citações ABNT. O corpo ainda é instrução de formatação e um exemplo de outro TCC. A capa de exemplo traz Epaminondas da Silva.
+O molde está em `_local/tcc1-overleaf/`, extraído do zip `TCC_I___Samuel_Anthonny_Fossari_Monteiro.zip`. É o template de artigo do SISBI, com citações ABNT. O corpo ainda é instrução de formatação e um exemplo de outro TCC. A capa de exemplo traz Epaminondas da Silva.
 
 ## Onde entra cada coisa já feita
 
